@@ -187,5 +187,73 @@ LLMs
 LangChain
               ↓
 RAG
+🛠️ Development Journey
+
+I continuously practice coding and build projects to strengthen my understanding of:
+
+Python programming
+Object-Oriented Programming
+Django development
+REST API development
+React.js
+JavaScript ES6
+Database management
+Data analysis
+Generative AI
+Git & GitHub
+Deployment
+🚀 Deployment
+
+I have experience deploying frontend applications using:
+
+Vercel
+GitHub
+
+I also practice Git-based development workflows including:
+
+Repositories
+Commits
+Branches
+Version control
+Deployment
+📈 GitHub
+
+I continuously practice coding, build real-world projects, improve existing applications, and maintain my development projects on GitHub.
+
+⭐ Check out my repositories to follow my learning journey and explore my projects.
+
+🌐 Connect With Me
+
+🔗 LinkedIn
+https://www.linkedin.com/in/satti-bhanu-suma-sri-7294a7380/
+
+📂 GitHub
+https://github.com/bhanu-developer5161
+
+🌐 Portfolio
+https://my-portfolio-ajc3jce7n-bhanu-developer.vercel.app/
+
+🎯 My Goal
+
+To become a strong Python Full-Stack Developer with Generative AI skills by building practical applications, strengthening my backend and frontend skills, learning modern AI technologies, and gaining real-world development experience.
+
+⭐ Thanks for visiting my profile!
+
+Keep Learning • Keep Building • Keep Improving 🚀
+
+
+### One important correction
+
+I would **not** write that you are already an expert in:
+
+- LLMs
+- LangChain
+- RAG
+- Deep Learning
+- NLP
+
+Instead, the README correctly places them in your **learning journey**. As you actually complete each topic, we can move it into your demonstrated skills/projects.
+
+And because you've completed **Day 01 NumPy + Day 02 Pandas**, your README now accurately shows that progress.
               ↓
 FastAPI & Deployment
