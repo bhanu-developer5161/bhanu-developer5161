@@ -134,7 +134,7 @@ A responsive personal portfolio website showcasing my skills, projects, educatio
 **Technologies:** React.js, JavaScript, HTML5, CSS3
 
 **Live Portfolio:**  
-https://my-portfolio-ajc3jce7n-bhanu-developer.vercel.app/
+https://my-portfolio-six-ruby-wnhvk44ek4.vercel.app/
 
 ---
 
